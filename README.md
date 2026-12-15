@@ -4,7 +4,7 @@ Turn a hummed tune into a two-handed piano arrangement. The browser follows your
 
 ## Try it
 
-1. [Download Hum-to-Piano.html](https://github.com/Ali91154216138/Hum-to-Piano/raw/refs/heads/main/Hum-to-Piano.html) (24.8 MB) and open it in a desktop browser such as Edge or Chrome. The app runs offline.
+1. [Download the ZIP](https://github.com/Ali91154216138/Hum-to-Piano/archive/refs/heads/main.zip), extract it and open `Hum-to-Piano.html` in a desktop browser such as Edge or Chrome. The app runs offline.
 2. Choose **Try demo** to hear the synthesized tune *Window Light*, then **Make Piano**. Compare the original hum, the melody alone and both hands. Select a note to adjust its pitch or try a different accompaniment.
 3. Save both hands as a stereo **MP3** (256 kbps), **WAV** or **MIDI** with a separate track for each hand.
 
